@@ -41,6 +41,7 @@ se não houver "█" e a posição anterior ficará com o " " novamente
 se não houver "█" e a posição anterior ficará com o " " novamente
 ```
 
+
 ### Teste de Objetivo 
 Humano , BFS, DFS -> "C" chegou ao ponto "."
 
