@@ -1,6 +1,6 @@
 # Representação de cada ação
  ```
- Jogador(Humano, BFS, DFS)
+ Jogador(Humano, BFS)
  Ações(input()) -> input() = "a","d","w","s"
  Ações(input()) : Descreve como é feita a inserção de cada movimento possivel
  dentro do ambiente.
