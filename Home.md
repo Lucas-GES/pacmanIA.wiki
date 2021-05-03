@@ -40,6 +40,7 @@ se não houver "█" e a posição anterior ficará com o " " novamente
    4. Mover("s") = Posição do jogador C = [9][5] , ira trocar para C = [8][4] 
 se não houver "█" e a posição anterior ficará com o " " novamente
 ```
+
 ### Teste de Objetivo 
 Humano , BFS, DFS -> "C" chegou ao ponto "."
 
