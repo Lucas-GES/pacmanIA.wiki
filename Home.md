@@ -1,4 +1,4 @@
-# PACMAN com Agentes BFS e DFS
+# PACMAN com Agente BFS
 
 ## Estados Válidos do Jogo
 ```
@@ -43,7 +43,7 @@ se não houver "█" e a posição anterior ficará com o " " novamente
 
 
 ### Teste de Objetivo 
-Humano , BFS, DFS -> "C" chegou ao ponto "."
+Humano , BFS -> "C" chegou ao ponto "."
 
 ### Custo 
 custo = numero de jogadas/comandos no input 
